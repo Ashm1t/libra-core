@@ -1,0 +1,53 @@
+{
+  "name": "@libra/core",
+  "version": "0.1.0",
+  "description": "Open-source LaTeX document generation engine with RAG template retrieval",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "latex",
+    "pdf",
+    "document-generation",
+    "rag",
+    "templates",
+    "pdflatex",
+    "question-paper",
+    "resume",
+    "research-paper",
+    "open-source"
+  ],
+  "author": "Ashm1t",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ashm1t/libra-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ashm1t/libra-core/issues"
+  },
+  "homepage": "https://github.com/Ashm1t/libra-core#readme",
+  "dependencies": {
+    "groq-sdk": "^0.12.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ]
+}
